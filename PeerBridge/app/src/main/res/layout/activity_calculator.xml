@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_toolbar" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            style="@style/Text.Caption"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text="Result" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="start"
+            android:gravity="end"
+            android:maxLines="1"
+            android:text="0"
+            android:textColor="@color/purple_dark"
+            android:textSize="44sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etInput"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_search"
+            android:cursorVisible="true"
+            android:gravity="end|center_vertical"
+            android:hint="Input"
+            android:importantForAutofill="no"
+            android:inputType="none"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/text_primary"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/keypad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/purple_soft"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button style="@style/CalcKey.Operator" android:text="C" />
+            <Button style="@style/CalcKey.Operator" android:text="⌫" />
+            <Button style="@style/CalcKey.Operator" android:text="%" />
+            <Button style="@style/CalcKey.Operator" android:text="÷" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button style="@style/CalcKey" android:text="7" />
+            <Button style="@style/CalcKey" android:text="8" />
+            <Button style="@style/CalcKey" android:text="9" />
+            <Button style="@style/CalcKey.Operator" android:text="×" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button style="@style/CalcKey" android:text="4" />
+            <Button style="@style/CalcKey" android:text="5" />
+            <Button style="@style/CalcKey" android:text="6" />
+            <Button style="@style/CalcKey.Operator" android:text="−" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button style="@style/CalcKey" android:text="1" />
+            <Button style="@style/CalcKey" android:text="2" />
+            <Button style="@style/CalcKey" android:text="3" />
+            <Button style="@style/CalcKey.Operator" android:text="+" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <Button style="@style/CalcKey" android:text="±" />
+            <Button style="@style/CalcKey" android:text="0" />
+            <Button style="@style/CalcKey" android:text="." />
+            <Button style="@style/CalcKey.Equals" android:text="=" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

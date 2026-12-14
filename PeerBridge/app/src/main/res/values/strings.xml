@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PeerBridge</string>
+    <string name="tagline">Learn Together,\nGrow Together</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_resources">Resources</string>
+    <string name="nav_sessions">Sessions</string>
+    <string name="nav_tools">Lab Tools</string>
+    <string name="nav_profile">Profile</string>
+    <string name="alarm_channel_name">Session reminders</string>
+    <string name="alarm_channel_desc">Alarms for peer learning sessions</string>
+</resources>

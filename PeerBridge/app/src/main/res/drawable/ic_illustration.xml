@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="240dp"
+    android:viewportWidth="200"
+    android:viewportHeight="160">
+    <!-- backdrop -->
+    <path
+        android:fillColor="#EDE7FF"
+        android:pathData="M28,88a72,72 0,1 0,144 0a72,72 0,1 0,-144 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7"
+        android:pathData="M150,30a6,6 0,1 0,12 0a6,6 0,1 0,-12 0" />
+    <path
+        android:fillColor="#B9A8FF"
+        android:pathData="M36,40a4,4 0,1 0,8 0a4,4 0,1 0,-8 0" />
+    <path
+        android:fillColor="#FF7AB6"
+        android:pathData="M170,70a3,3 0,1 0,6 0a3,3 0,1 0,-6 0" />
+    <!-- graduation cap -->
+    <path
+        android:fillColor="#4B2FD6"
+        android:pathData="M100,10L126,21L100,32L74,21Z" />
+    <path
+        android:fillColor="#6D4AFF"
+        android:pathData="M86,26L86,34C92,39 108,39 114,34L114,26L100,32Z" />
+    <!-- left student -->
+    <path
+        android:fillColor="#FF7AB6"
+        android:pathData="M38,128C38,100 50,86 64,86C78,86 90,100 90,128Z" />
+    <path
+        android:fillColor="#3D2C4E"
+        android:pathData="M48,62a16,17 0,1 0,32 0a16,17 0,1 0,-32 0" />
+    <path
+        android:fillColor="#FFD3B5"
+        android:pathData="M51,65a13,14 0,1 0,26 0a13,14 0,1 0,-26 0" />
+    <!-- right student -->
+    <path
+        android:fillColor="#6D4AFF"
+        android:pathData="M110,128C110,98 122,82 136,82C150,82 162,98 162,128Z" />
+    <path
+        android:fillColor="#2B2240"
+        android:pathData="M121,58a15,15 0,1 0,30 0a15,15 0,1 0,-30 0" />
+    <path
+        android:fillColor="#E8B48F"
+        android:pathData="M123,61a13,14 0,1 0,26 0a13,14 0,1 0,-26 0" />
+    <!-- laptop -->
+    <path
+        android:fillColor="#3D3A57"
+        android:pathData="M76,94h48a4,4 0,0 1,4 4v26h-56v-26a4,4 0,0 1,4 -4z" />
+    <path
+        android:fillColor="#B9A8FF"
+        android:pathData="M83,102h34v4h-34zM83,110h24v4h-24z" />
+    <path
+        android:fillColor="#CFC4FF"
+        android:pathData="M62,124h76v5a5,5 0,0 1,-5 5h-66a5,5 0,0 1,-5 -5z" />
+    <!-- books -->
+    <path
+        android:fillColor="#FF9F43"
+        android:pathData="M150,128h30v8h-30z" />
+    <path
+        android:fillColor="#2EB67D"
+        android:pathData="M154,120h24v8h-24z" />
+    <path
+        android:fillColor="#3D8BFF"
+        android:pathData="M20,128h30v8h-30z" />
+    <!-- floor -->
+    <path
+        android:fillColor="#DCD3FF"
+        android:pathData="M14,136h172v4h-172z" />
+</vector>

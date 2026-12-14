@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6D4AFF</color>
+    <color name="purple_dark">#4B2FD6</color>
+    <color name="purple_light">#EDE7FF</color>
+    <color name="purple_soft">#F6F3FF</color>
+    <color name="lavender">#B9A8FF</color>
+    <color name="accent_pink">#FF7AB6</color>
+    <color name="accent_green">#2EB67D</color>
+    <color name="accent_orange">#FF9F43</color>
+    <color name="accent_blue">#3D8BFF</color>
+    <color name="accent_red">#E5484D</color>
+    <color name="text_primary">#1F1B2E</color>
+    <color name="text_secondary">#6B6880</color>
+    <color name="divider">#E4E0F0</color>
+    <color name="background">#FBFAFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="star">#FFB800</color>
+</resources>

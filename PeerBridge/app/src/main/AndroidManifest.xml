@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.PeerBridge">
+
+        <activity
+            android:name=".ui.WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".auth.SignupActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".auth.LoginActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.MainActivity" />
+        <activity android:name=".ui.PeersActivity" />
+        <activity android:name=".ui.PeerDetailActivity" />
+        <activity android:name=".ui.AddResourceActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.AboutSdgActivity" />
+
+        <activity android:name=".labs.VisitingCardActivity" />
+        <activity android:name=".labs.CalculatorActivity" />
+        <activity android:name=".labs.WallpaperActivity" />
+        <activity android:name=".labs.CounterActivity" />
+        <activity android:name=".labs.SessionReminderActivity" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".labs.AlarmRingActivity" android:launchMode="singleTop" />
+
+        <receiver
+            android:name=".labs.AlarmReceiver"
+            android:exported="false" />
+    </application>
+</manifest>
